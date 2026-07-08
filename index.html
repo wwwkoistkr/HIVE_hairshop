@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serene Studio - Find Your Inner Calm</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#7a5249",
+                        "on-surface-variant": "#4e453c",
+                        "outline": "#80756b",
+                        "tertiary-fixed": "#ffdad2",
+                        "surface-bright": "#fbf9f4",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#d9e7d0",
+                        "on-tertiary-fixed": "#2f140d",
+                        "primary-fixed": "#ffddb6",
+                        "secondary": "#566250",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e4e2dd",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#fffbff",
+                        "on-primary-fixed": "#291801",
+                        "on-tertiary-fixed-variant": "#623e35",
+                        "background": "#fbf9f4",
+                        "surface-container-high": "#eae8e3",
+                        "inverse-primary": "#e2c19b",
+                        "on-secondary-fixed": "#141e10",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#735a3a",
+                        "surface-container": "#f0eee9",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f5f3ee",
+                        "surface": "#fbf9f4",
+                        "primary-container": "#8b704f",
+                        "on-secondary-container": "#5c6855",
+                        "on-background": "#1b1c19",
+                        "inverse-surface": "#30312e",
+                        "tertiary-container": "#956a61",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#eebbaf",
+                        "surface-dim": "#dbdad5",
+                        "secondary-container": "#d9e7d0",
+                        "on-tertiary-container": "#fffbff",
+                        "secondary-fixed-dim": "#bdcbb4",
+                        "on-surface": "#1b1c19",
+                        "primary-fixed-dim": "#e2c19b",
+                        "on-secondary-fixed-variant": "#3e4a39",
+                        "surface-container-highest": "#e4e2dd",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-primary-fixed-variant": "#594325",
+                        "primary": "#705838",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#d1c4b8",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "label-lg": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "body-sm": ["Montserrat"],
+                        "label-md": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "body-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "1", "letterSpacing": "0.03em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #1a1816; color: #f2efe9; font-family: 'Montserrat', sans-serif; }
+        .ambient-shadow { box-shadow: 0 0 50px rgba(212, 175, 131, 0.15); }
+        .hover-lit:hover { box-shadow: 0 0 20px rgba(212, 175, 131, 0.25); text-shadow: 0 0 8px rgba(212, 175, 131, 0.4); }
+    </style>
+</head>
+<body class="bg-[#1a1816] text-[#f2efe9] font-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-[#1a1816]/95 backdrop-blur-sm border-b border-[#332f2a] w-full fixed top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<!-- Left: Search (Hidden on Mobile for simplicity, or icon only) -->
+<div class="hidden md:flex items-center text-[#a89f91] hover:text-[#d4af83] cursor-pointer transition-colors hover-lit">
+<span class="material-symbols-outlined mr-2">search</span>
+<span class="font-label-lg text-label-lg">Search</span>
+</div>
+<!-- Center: Logo -->
+<a class="font-display-lg text-headline-md tracking-tighter text-[#f2efe9] absolute left-1/2 transform -translate-x-1/2 hover-lit" href="#">
+                SERENE STUDIO
+            </a>
+<!-- Right: Navigation & Actions -->
+<div class="flex items-center space-x-6 md:space-x-8 ml-auto">
+<div class="hidden md:flex space-x-6">
+<a class="text-[#d4af83] border-b-2 border-[#d4af83] pb-1 font-label-lg text-label-lg hover:bg-[#2a2622] transition-all duration-300 hover-lit" href="#videos">Videos</a>
+<a class="text-[#a89f91] hover:text-[#d4af83] transition-colors font-label-lg text-label-lg hover:bg-[#2a2622] transition-all duration-300 hover-lit" href="#playlists">Playlists</a>
+<a class="text-[#a89f91] hover:text-[#d4af83] transition-colors font-label-lg text-label-lg hover:bg-[#2a2622] transition-all duration-300 hover-lit" href="#community">Community</a>
+<a class="text-[#a89f91] hover:text-[#d4af83] transition-colors font-label-lg text-label-lg hover:bg-[#2a2622] transition-all duration-300 hover-lit" href="#about">About</a>
+</div>
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined text-[#a89f91] hover:text-[#d4af83] cursor-pointer transition-colors md:hidden hover-lit">menu</span>
+<span class="material-symbols-outlined text-[#a89f91] hover:text-[#d4af83] cursor-pointer transition-colors hidden md:block hover-lit">account_circle</span>
+<button class="bg-[#d4af83] text-[#1a1816] font-label-lg text-label-lg px-6 py-2 rounded scale-95 active:scale-90 transition-transform hover:bg-[#e2c49e] hover:shadow-[0_0_20px_rgba(212,175,131,0.4)] hidden sm:block">
+                        Subscribe
+                    </button>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-24 md:pt-32">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap flex flex-col md:flex-row items-center gap-12 md:gap-gutter">
+<div class="w-full md:w-1/2 flex flex-col items-start text-left">
+<span class="font-label-lg text-label-lg text-[#d4af83] mb-4 uppercase tracking-widest">New Series</span>
+<h1 class="font-display-lg text-display-lg md:text-[64px] leading-tight mb-6 text-[#f2efe9]">
+                    Find Your<br/>Inner Calm
+                </h1>
+<p class="font-body-lg text-body-lg text-[#a89f91] mb-8 max-w-md">
+                    Curated visual essays and guided reflections designed to bring tranquility to your daily routine. Join us in exploring the art of living well.
+                </p>
+<a class="group flex items-center border-b border-[#f2efe9] pb-1 text-[#f2efe9] font-label-lg text-label-lg hover:text-[#d4af83] hover:border-[#d4af83] transition-colors hover-lit" href="#videos">
+                    Discover now 
+                    <span class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="w-full md:w-1/2 relative aspect-video bg-[#2a2622] rounded-lg overflow-hidden flex items-center justify-center ambient-shadow group cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A serene, minimalist living room bathed in soft, warm morning light. Neutral tones, natural wood textures, and a single elegant vase with dry branches. High fashion editorial style, calming atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAE3GhN32UFYVEF0De60Ci2kzjYe7XhjjS32fXwBzn8Dw5MJvRy33ixgE-wQwpkKTn0WQPG5WfFKLpUdZ_aUxD8A2fVcS72p2Lhjt_f-Nffl0Rleii9IMw3UynYUBnhABPvXcDgrsC5CE2Ba9eB3Io8XVYbGfVH1XXdS4tiu39qcbZ9aB5XEdy9KyySasZkB8BrJMN_Hdm8JAdKnZ0boy90tQBVl-6oHOfcBt35hhWrRNBlllFaIuA9')"></div>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors"></div>
+<button class="relative z-10 w-16 h-16 bg-[#d4af83]/90 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform hover:shadow-[0_0_20px_rgba(212,175,131,0.6)]">
+<span class="material-symbols-outlined text-[#1a1816]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</section>
+<!-- Featured Content (Bento Grid Style) -->
+<section class="bg-[#211f1c] py-section-gap" id="videos">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-[#f2efe9] mb-4">Curated Collections</h2>
+<p class="font-body-md text-body-md text-[#a89f91]">Explore our most carefully crafted visual journeys.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Featured -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative aspect-[16/9] md:aspect-[4/3] rounded-lg overflow-hidden bg-[#2a2622] mb-4 shadow-[0_4px_20px_rgba(0,0,0,0.3)]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="A minimalist overhead shot of natural skincare ingredients: sage leaves, almonds, and a simple white ceramic jar on a soft pale green background. Editorial product photography style, calm and clean." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB4D5QnOfvSrEOncparMz86MNu7PhPN3DhmoXLaimnZjQEQCrESQw1ctcPGlFfU_VQdO2uu8XncveOXbhR49Han2B1_WJ8_chlYwGnFYKSgj2dYripZJiUOQAB_Mdprqopwu-_NoRTLd1-k8l12DG5Xtba-EKWyIEIj6eTEiEvPv3LdgNvJsWEELoA5DVqTFltx-TzYtE9oXU2Z7rmSm9HD3JVxucZe7EcMHIqIjs4KCi659Z2GSHZO')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1a1816] via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<span class="bg-[#1a1816]/80 border border-[#d4af83]/30 px-4 py-2 font-label-md text-label-md text-[#d4af83] rounded inline-block backdrop-blur-md">Morning Rituals</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-[#f2efe9] group-hover:text-[#d4af83] transition-colors hover-lit">The Art of Slow Mornings</h3>
+<p class="font-body-sm text-body-sm text-[#a89f91] mt-2">15 mins • Guided Routine</p>
+</div>
+<!-- Side Stack -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<div class="group cursor-pointer flex-1">
+<div class="relative h-48 rounded-lg overflow-hidden bg-[#2a2622] mb-4 shadow-[0_4px_20px_rgba(0,0,0,0.3)]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="Warm sunlight filtering through linen curtains onto a wooden desk with a delicate cup of tea and an open journal. Soft, inviting aesthetic, focus on texture and light." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDOhp5mwihK1S4YDv54jTTEJIOeECmo0lIA_DJgWCKXspyuDYURw2nviQCQ5lGRgZbHOINkKbEez21lTP1ohNW7_o-Wpb5wtqm2jNdMW3MQZijlfLTyK3mO1N2h_mG-Mc7lvRB-ED3li7o6TnKn8Rheuh2ezZtwJa-jHjAdy5thEYGP4cKubLbCM-_rD8wWoECAenoTui0CQysuJwDwhbARvfRzxv3mY3u3TsVgLvybhVduoGU9-ZI')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1a1816] via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-[#1a1816]/80 border border-[#d4af83]/30 px-3 py-1 font-label-md text-label-md text-[#d4af83] rounded inline-block backdrop-blur-md">Focus</span>
+</div>
+</div>
+<h3 class="font-headline-md text-[20px] leading-tight text-[#f2efe9] group-hover:text-[#d4af83] transition-colors hover-lit">Deep Work Soundscapes</h3>
+</div>
+<div class="group cursor-pointer flex-1">
+<div class="relative h-48 rounded-lg overflow-hidden bg-[#2a2622] mb-4 shadow-[0_4px_20px_rgba(0,0,0,0.3)]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="A peaceful portrait of a woman looking away, soft natural lighting highlighting healthy hair and skin. Minimalist white background, high-end salon aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAiGDRjRSQHw09dfJ4m2g6jtrBd45qpZgkhjEXZOfYa29DIbrPlT_eUgXE5WUARMmvYX1GQ_NHZNCUAis-RAsLUE33PNLM3V8YtzyoR0b6jvDoi6ppG_QbQQt6IkvZDtGdb5OteAFOuKVNqDcsSRpAJMMJ7kMhJpnxHkkkTf5fKatlDXt5PEfqiSC59b1SSVl7IaBGN-aSOfBMVxfM1nG61tJQWdQlwoSoTlykiAX0qpXPoOdtBEAKy')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1a1816] via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-[#1a1816]/80 border border-[#d4af83]/30 px-3 py-1 font-label-md text-label-md text-[#d4af83] rounded inline-block backdrop-blur-md">Self Care</span>
+</div>
+</div>
+<h3 class="font-headline-md text-[20px] leading-tight text-[#f2efe9] group-hover:text-[#d4af83] transition-colors hover-lit">Evening Wind Down</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Creator Highlights -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop" id="about">
+<div class="flex flex-col md:flex-row items-center gap-12 md:gap-24">
+<div class="w-full md:w-5/12">
+<div class="aspect-[3/4] rounded-t-full rounded-b-lg overflow-hidden bg-[#211f1c] relative shadow-[0_10px_40px_rgba(0,0,0,0.5)]">
+<div class="absolute inset-0 bg-cover bg-center opacity-90" data-alt="A warm, professional portrait of a woman in her 30s with an effortless, sophisticated style. She is smiling softly, wearing a neutral-toned linen blouse, standing in a brightly lit, minimalist studio space." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCGCXBxuPKlQccoDhqi3RNhAI3noWTmgOVZSn2jHxGR80ROmHWPQmHd_6NkZTcANqIWaM-GRRo9AQqbdCtWrKf7BfQdhEGFvmG5JR9qi4nfMRr_DjKR2alS143MQSAuedgSbs-ZXueRiS3yc41hy8lEVtZnM5TMOTRX-23U68wMlcEfJhbU7XGeDWjxkL6_CzDJD9fWX34-5d2muczbBzKpa5u-Bz6UK4eeBlR3A5Q1DYrNFyMxCdnC')"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-[#1a1816]/50"></div>
+</div>
+</div>
+<div class="w-full md:w-7/12">
+<span class="font-label-lg text-label-lg text-[#d4af83] mb-4 uppercase tracking-widest block">The Creator</span>
+<h2 class="font-display-lg text-display-lg mb-6 text-[#f2efe9]">Meet Elena</h2>
+<p class="font-body-lg text-body-lg text-[#a89f91] mb-6 leading-relaxed">
+                        "I created Serene Studio as a digital sanctuary—a place to escape the noise and reconnect with intention. My background in visual arts and mindfulness practices informs every piece of content we share here."
+                    </p>
+<p class="font-body-md text-body-md text-[#a89f91] mb-8">
+                        Through our weekly videos, we explore themes of minimalist living, emotional well-being, and aesthetic appreciation. Welcome to our salon.
+                    </p>
+<button class="border border-[#d4af83] text-[#d4af83] font-label-lg text-label-lg px-8 py-3 rounded hover:bg-[#d4af83] hover:text-[#1a1816] transition-colors hover:shadow-[0_0_20px_rgba(212,175,131,0.3)]">
+                        Read Full Story
+                    </button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-[#24211e] text-[#f2efe9] py-24 text-center px-margin-mobile border-y border-[#332f2a]">
+<div class="max-w-2xl mx-auto flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-6 text-[#d4af83]">spa</span>
+<h2 class="font-display-lg text-display-lg mb-6 text-[#f2efe9]">Join the Community</h2>
+<p class="font-body-lg text-body-lg text-[#a89f91] mb-10">
+                    Subscribe to our channel to receive weekly moments of calm directly in your feed. No noise, just inspiration.
+                </p>
+<button class="bg-[#d4af83] text-[#1a1816] font-label-lg text-label-lg px-10 py-4 rounded shadow-lg hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(212,175,131,0.4)] hover:bg-[#e2c49e] transition-all duration-300 flex items-center">
+<span class="material-symbols-outlined mr-2">smart_display</span>
+                    Subscribe on YouTube
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#12100e] border-t border-[#332f2a] full-width mt-auto">
+<div class="w-full py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-display-lg text-headline-sm text-[#f2efe9] hover-lit">
+                SERENE STUDIO
+            </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-body-sm text-body-sm text-[#a89f91] hover:text-[#d4af83] transition-colors opacity-80 hover:opacity-100 hover-lit" href="#">Terms</a>
+<a class="font-body-sm text-body-sm text-[#a89f91] hover:text-[#d4af83] transition-colors opacity-80 hover:opacity-100 hover-lit" href="#">Privacy</a>
+<a class="font-body-sm text-body-sm text-[#a89f91] hover:text-[#d4af83] transition-colors opacity-80 hover:opacity-100 hover-lit" href="#">Contact</a>
+<a class="font-body-sm text-body-sm text-[#a89f91] hover:text-[#d4af83] transition-colors opacity-80 hover:opacity-100 hover-lit" href="#">Newsletter</a>
+</div>
+<div class="font-body-sm text-body-sm text-[#8c8275] text-center md:text-right">
+                © 2024 Serene Studio. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>
